@@ -1,0 +1,173 @@
+/* ================= HEADER ================= */
+.header {
+  width: 100%;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* top banner: yellow strip + tagline + logo */
+.header .yellow-ban-Image {
+  display: block;
+  width: 100%;
+  min-height: 60px;
+  background: #f5b800;
+  object-fit: cover;
+}
+.header .header-tagline {
+  margin: 0;
+  padding: 10px 20px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #5b1a6b;
+  background: #fff3c4;
+}
+.header .desk-logo {
+  display: block;
+  max-height: 70px;
+  min-width: 120px;
+  min-height: 50px;
+  margin: 8px 15px 8px auto;
+}
+
+/* social follow row */
+.header .center-header {
+  padding: 8px 0;
+  background: #f7f7f7;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  align-items: center;
+}
+.header .center-header p {
+  margin: 0 8px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  white-space: nowrap;
+  line-height: 25px;
+}
+.header .center-header .d-flex {
+  align-items: center;
+}
+.header .center-header a {
+  display: inline-block;
+  margin-right: 4px;
+}
+.header .center-header img {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+  background: #ddd;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+.header .center-header a:hover img {
+  opacity: 0.75;
+}
+
+/* bottom nav bar */
+.header .bottom-header {
+  background: #5b1a6b;
+}
+.header .bottom-header .bg,
+.header .bottom-header .bg-2,
+.header .bottom-header .bg-3 {
+  background: transparent;
+}
+.header .bottom-header .row.bg-white {
+  margin: 0;
+  background: #5b1a6b !important;
+  align-items: center;
+}
+.header .bottom-header .navbar {
+  padding: 0;
+}
+.header .bottom-header .navbar-nav {
+  flex-direction: row;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.header .bottom-header .nav-item {
+  position: relative;
+  list-style: none;
+}
+/* .header .bottom-header .nav-link {
+  display: block;
+  padding: 14px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.2s;
+} */
+/* .header .bottom-header .nav-link:hover,
+.header .bottom-header .nav-item:hover > .nav-link {
+  background: #f5b800;
+  color: #3b0f46;
+} */
+
+/* dropdown (hover pe khulega, Bootstrap JS ki zaroorat nahi) */
+.header .bottom-header .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+  min-width: 280px;
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+  background: #fff;
+  border: 0;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+.header .bottom-header .nav-item.dropdown:hover > .dropdown-menu {
+  display: block;
+}
+.header .bottom-header .dropdown-item {
+  display: block;
+  padding: 9px 16px;
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+  white-space: normal;
+}
+.header .bottom-header .dropdown-item:hover {
+  background: #fff3c4;
+  color: #5b1a6b;
+}
+.header .dropdown-item.d-none {
+  display: none !important;
+}
+
+/* search box */
+.header .header-search {
+  display: flex;
+  justify-content: flex-end;
+}
+.header .bottom-right {
+  width: 100%;
+}
+.header .nav-form {
+  display: flex;
+  margin: 0;
+}
+.header .nav-form input[type="search"] {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 0;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+.header .nav-form button {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 0 4px 4px 0;
+  background: #f5b800;
+  color: #3b0f46;
+  cursor: pointer;
+}
